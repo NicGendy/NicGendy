@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="" width="100%" alt="Header Profil">
+  <img src="./github-header-banner.png" width="100%" alt="Header Profil">
 </div>
 
 # Hi there, I'm NicGendy! 👋
