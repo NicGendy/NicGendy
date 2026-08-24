@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://cdn2.steamgriddb.com/hero_thumb/0a62cbbf9e15cfbed0899bc2d1725c10.webm" width="600" alt="Banner GIF">
+  <img src="" width="100%" alt="Header Profil">
 </div>
 
 # Hi there, I'm NicGendy! 👋
