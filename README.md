@@ -17,5 +17,5 @@ As an informatics graduate, I specialize in machine learning and applied systems
 * **Soft Skills**: Communication, Teamwork, Problem Solving, Troubleshooting, Adaptability, Critical Thinking.
 
 ## 🌐 Social Media & Connect
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](www.linkedin.com/in/nicholas-gendy-putra-mahardika)
+[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/nicholas-gendy-putra-mahardika)
 [<img src="https://img.shields.io/badge/Portfolio-252525?style=for-the-badge&logo=macys&logoColor=white" />](LINK_PORTFOLIO_MU)
