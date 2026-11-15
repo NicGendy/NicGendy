@@ -7,11 +7,11 @@ As an informatics graduate, I specialize in machine learning and applied systems
 
 ## 🛠️ Skills & Tech Stack
 * **Languages**: Python, SQL, C/C++ (Arduino).
-* **ML/AI**: PyTorch, TensorFlow, Keras, Scikit-Learn, Hugging Face.
+* **ML/AI**: PyTorch, TensorFlow, Keras, Scikit-Learn.
 * **Backend**: Flask, FastAPI.
 * **Tools**: Git, GitHub, Docker, Linux (WSL).
 * **Hardware**: Arduino, ESP32.
-* **Platforms**: Kaggle, Google Colab.
+* **Platforms**: Google Colab.
 
 ## 📈 GitHub Stats
 <div align="center">
